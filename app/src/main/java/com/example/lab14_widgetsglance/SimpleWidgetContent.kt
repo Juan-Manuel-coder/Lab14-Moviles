@@ -1,3 +1,5 @@
+package com.example.lab14_widgetsglance
+
 import android.content.Context
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.unit.dp
